@@ -1,0 +1,1212 @@
+[
+ {
+  "position": 1,
+  "question": "Como são classificados os pigmentos ativos?",
+  "options": [
+   "Adesivas, polares e mecânicas",
+   "Cargas ou extensores",
+   "Colorido ou opacificante, metálico e anticorrosivo",
+   "Catódica, anódica e barreira"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 2,
+  "question": "Qual o mecanismo em que a cura da película é feita através de reação com a umidade do ar?",
+  "options": [
+   "Coalescência",
+   "Hidrólise",
+   "Oxidação",
+   "Evaporação de solvente"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 3,
+  "question": "O que é pot life?",
+  "options": [
+   "É o tempo mínimo que devemos esperar para aplicação da demão subsequente",
+   "É o tempo de vida útil da mistura, ou seja, o tempo que temos para usar a tinta após misturarmos os componentes",
+   "É o tempo mínimo em que devemos pintar uma determinada área ou peça",
+   "É o tempo em que devemos esperar a tinta descansar após a mistura"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 4,
+  "question": "Podemos afirmar que uma tinta curada com epóxi-amida tem?",
+  "options": [
+   "Melhor resistência à água e baixa flexibilidade",
+   "Pior resistência à água e alta flexibilidade",
+   "Melhor resistência à água e alta flexibilidade",
+   "Melhor resistência química"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 5,
+  "question": "Quais os parâmetros o profissional consegue identificar no esquema de pintura utilizado para tratamento da superfície e aplicação das tintas?",
+  "options": [
+   "Todas as respostas anteriores",
+   "Número de demãos",
+   "Perfil de rugosidade do aço",
+   "O método de aplicação"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 6,
+  "question": "O que é tempo de indução?",
+  "options": [
+   "Tempo máximo de vida útil que tem a tinta depois de misturada",
+   "Tempo de espera necessário, após a mistura dos componentes de determinados tipos de tintas, para que se inicie o processo de polimerização",
+   "Tempo máximo de estocagem da tinta",
+   "Tempo que se deve estocar a tinta"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 7,
+  "question": "Qual o item abaixo não é um tipo de película?",
+  "options": [
+   "Oleosa",
+   "Coesão",
+   "Úmida",
+   "Cerosa"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 8,
+  "question": "Os graus de intemperismo de superfícies pintadas conforme a norma ASTM D 610 são?",
+  "options": [
+   "WJ-1; WJ-2; WJ-3; WJ-4",
+   "Sa 1; Sa 2; Sa 2½; Sa 3",
+   "A; B; C; D",
+   "8; 6; 4; 2; 0"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 9,
+  "question": "Quais são os mecanismos de proteção conferidos por pintura industrial?",
+  "options": [
+   "Proteção catódica",
+   "Todas as respostas acima",
+   "Barreira",
+   "Passivação anódica"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 10,
+  "question": "O que é alastramento?",
+  "options": [
+   "Característica da tinta em que a película, durante a aplicação, nivela-se uniformemente sobre a superfície",
+   "Mudança de coloração para amarelo, observada em algumas pinturas de cores claras",
+   "Nenhuma das respostas anteriores",
+   "Elevada espessura da película de tinta, caracterizada pelo tipo de resina"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 11,
+  "question": "Quais são os constituintes de uma tinta?",
+  "options": [
+   "N.R.A.",
+   "Solvente, pigmento, aditivo e resina",
+   "Anilina, pigmento, resina e solvente",
+   "Resina, secante, plastificante e aditivo"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 12,
+  "question": "O que é descoloração?",
+  "options": [
+   "Defeito causado pela perda de aderência da película seca",
+   "Alteração da cor original",
+   "Película de tinta aplicada na espessura especificada",
+   "Remoção de óxidos por processo químico ou eletroquímico"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 13,
+  "question": "Qual o padrão de limpeza que obtemos realizando tratamento mecânico em superfície de aço?",
+  "options": [
+   "St 3",
+   "WJ-3",
+   "Sa 2½",
+   "Sa 3"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 14,
+  "question": "Quando usamos o termo recorte na pintura industrial, estamos nos referindo a:",
+  "options": [
+   "Pintura realizada com airless",
+   "Pintura realizada com rolo de lã de carneiro",
+   "Pintura realizada com trincha",
+   "Pintura realizada com pistola convencional"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 15,
+  "question": "Qual atmosfera podemos considerar para trabalhos executados em plataformas marítimas?",
+  "options": [
+   "Atmosfera urbana",
+   "Atmosfera rural e seca",
+   "Atmosfera pouco agressiva",
+   "Atmosfera altamente agressiva"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 16,
+  "question": "O que é massa?",
+  "options": [
+   "Tipo de revestimento de alta consistência, próprio para proteger, preencher frestas e nivelar superfícies",
+   "Defeito superficial da película no qual a cor ou tonalidade apresentam-se diferentes do restante da superfície",
+   "Unidade de medida equivalente ao milésimo da polegada",
+   "Nenhuma das respostas anteriores"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 17,
+  "question": "Cargas e extensores têm como finalidade?",
+  "options": [
+   "Reforçar a película, regular o brilho e a consistência, aumentar o teor de sólidos nas tintas de alta espessura e substituir parte do pigmento anticorrosivo e parte da resina",
+   "N.R.A.",
+   "Diminuição dos processos de cura da tinta",
+   "Aumento no rendimento da tinta para facilitar a aplicação"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 18,
+  "question": "Caso haja dificuldade de dispersão dos pigmentos, a tinta deve ser?",
+  "options": [
+   "Rejeitada",
+   "Todas as alternativas estão corretas",
+   "Diluída",
+   "Aceita"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 19,
+  "question": "Qual a principal finalidade da tinta poli-isocianato?",
+  "options": [
+   "Agir como selador",
+   "Promover aderência sobre o aço carbono",
+   "Garantir ao substrato maior poder de cobertura",
+   "Promover aderência sobre aço galvanizado"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 20,
+  "question": "Qual umidade relativa do ar máxima aceitável para aplicação de tintas, exceto a tinta N-2680?",
+  "options": [
+   "85%",
+   "40 °C",
+   "52 °C",
+   "90%"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 21,
+  "question": "O que é tempo de repintura?",
+  "options": [
+   "É o tempo mínimo que a tinta deve ser usada após a mistura",
+   "É o tempo que devemos esperar a tinta descansar após a mistura",
+   "É o tempo mínimo e máximo para aplicação da demão subsequente e ou transporte da peça pintada",
+   "É o tempo mínimo para pintar uma determinada área ou peça"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 22,
+  "question": "Qual resina apresenta melhor resistência à água?",
+  "options": [
+   "Epóxi-amida",
+   "Poliuretânica",
+   "Alquídica",
+   "Epóxi-amina"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 23,
+  "question": "O que é carepa de laminação?",
+  "options": [
+   "Película ou conjunto de películas secas ou úmidas de tintas",
+   "Substância que induz, altera ou acelera uma reação química",
+   "Um tipo de tinta de fundo",
+   "Camada superficial de óxidos de ferro, dura e aderente ao metal-base, oriunda do processo de laminação a quente"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 24,
+  "question": "O que é corrosão uniforme?",
+  "options": [
+   "São cavidades apresentando profundidade geralmente maior que seu diâmetro",
+   "É aquela que apresenta fundo arredondado e profundidade geralmente menor que seu diâmetro",
+   "É um ataque da superfície do material pelos agentes corrosivos, conduzindo a uma diminuição da espessura da superfície",
+   "São formas de trincas que se propagam pelo interior dos grãos"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 25,
+  "question": "O que é um esquema de pintura?",
+  "options": [
+   "É o detalhamento do preparo da superfície, sistemas de pintura, cores, espessura seca e métodos de aplicação",
+   "É o serviço que o inspetor mandar executar",
+   "É a tinta a ser utilizada no serviço",
+   "É o tratamento de superfície executado"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 26,
+  "question": "Qual a tinta abaixo é muito utilizada em pintura de plataformas marítimas?",
+  "options": [
+   "Alquídica",
+   "PVA",
+   "Betuminosa",
+   "Epóxi"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 27,
+  "question": "Atmosfera marinha significa?",
+  "options": [
+   "N.R.A.",
+   "Significa atmosfera situada após 500 metros da praia e até onde os sais possam alcançar",
+   "Significa atmosfera que se dá em toda parte terrestre",
+   "Significa atmosfera situada sobre o mar e na orla marítima até 500 metros da praia para o mar"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 28,
+  "question": "O que é meio corrosivo?",
+  "options": [
+   "Condições climáticas naturais ou artificiais",
+   "Degradação natural da película de tinta causada pela exposição aos raios ultravioleta, caracterizada pela perda de brilho, cor e formação de pó na superfície da película",
+   "Qualquer ambiente que possa promover reações químicas ou eletroquímicas na superfície metálica a ele exposta",
+   "Todas as respostas anteriores"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 29,
+  "question": "A largura máxima de uma trincha é?",
+  "options": [
+   "6\"",
+   "5\"",
+   "4\"",
+   "3\""
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 30,
+  "question": "Qual o grau de jato abrasivo comercial?",
+  "options": [
+   "Sa 2",
+   "Sa 4",
+   "SP-11",
+   "Sa 2½"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 31,
+  "question": "Qual a temperatura máxima da superfície permitida para aplicação de tinta poliuretano?",
+  "options": [
+   "40 °C",
+   "85 °C",
+   "5 °C",
+   "52 °C"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 32,
+  "question": "Quais são os tipos de ligações adesivas?",
+  "options": [
+   "Opacificantes ou coloridos, extensores ou cargas e anticorrosivos",
+   "Arquitetônica, artística e industrial",
+   "Químicas, polares e mecânicas",
+   "Catódica, anódica e barreira"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 33,
+  "question": "Quais são os graus de preparação de superfície por meio de hidrojateamento segundo a norma NACE?",
+  "options": [
+   "Sa 1; Sa 2; Sa 2½; Sa 3",
+   "A; B; C; D",
+   "WJ-1; WJ-2; WJ-3; WJ-4",
+   "8; 6; 4; 2; 0"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 34,
+  "question": "Qual a tinta abaixo cuja formação da película é por meio de hidrólise?",
+  "options": [
+   "Sintética",
+   "Epóxi",
+   "Poliuretano",
+   "Silicato de etila"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 35,
+  "question": "Não deve ser aplicada tinta quando houver a expectativa de que a temperatura ambiente caia a quantos graus, antes de ter secado?",
+  "options": [
+   "2 °C",
+   "5 °C",
+   "1 °C",
+   "0 °C"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 36,
+  "question": "Das resinas abaixo, qual apresenta menor flexibilidade?",
+  "options": [
+   "Epóxi-amida",
+   "Esmalte sintético",
+   "Epóxi-amina",
+   "Alquídica"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 37,
+  "question": "O que é jateamento abrasivo? Marque a alternativa correta:",
+  "options": [
+   "É um processo de limpeza de superfície utilizando ferramentas mecânicas",
+   "É um processo de tratamento de superfície utilizando água a ultra alta pressão",
+   "É um processo de tratamento de superfície utilizando material abrasivo expelido através de um bico de jato",
+   "É um processo de limpeza de superfície utilizando lixa manual"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 38,
+  "question": "Assinale abaixo quais os dispositivos e equipamentos principais para aplicação de esquemas de pintura.",
+  "options": [
+   "Serra circular e marreta",
+   "Rolo e trincha",
+   "Equipamento para aplicação de metalização por aspersão térmica",
+   "Alicate multamperímetro e furadeira"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 39,
+  "question": "O tempo de indução de uma tinta geralmente é de?",
+  "options": [
+   "10 a 15 minutos",
+   "0 a 20 minutos",
+   "5 a 30 minutos",
+   "15 a 20 minutos"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 40,
+  "question": "O que é fervura?",
+  "options": [
+   "Oxidação que ocorre imediatamente após o processo de hidrojateamento",
+   "Formação de pequenas bolhas decorrentes da aplicação",
+   "Método de aplicação de tinta líquida por meio de esguicho em peças de geometria complexa",
+   "Aditivo que tem a propriedade de diminuir o brilho da película de tintas e vernizes"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 41,
+  "question": "O que é fosqueador?",
+  "options": [
+   "Mistura dos constituintes de uma tinta, de forma a torná-la uniforme",
+   "Aditivo que tem a propriedade de diminuir o brilho da película de tintas e vernizes",
+   "Método de aplicação que consiste em mergulhar a peça em um recipiente com tinta",
+   "Aglomerado indesejável na massa líquida de uma tinta que afeta suas propriedades"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 42,
+  "question": "Qual norma brasileira trata sobre certificação de pintor industrial?",
+  "options": [
+   "NBR ABNT 15239",
+   "NBR ABNT 16378",
+   "NBR ABNT 15185",
+   "NBR ABNT 15877"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 43,
+  "question": "Qual resina apresenta melhor resistência química?",
+  "options": [
+   "Epóxi-amida",
+   "Esmalte sintético",
+   "Epóxi-amina",
+   "Alquídica"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 44,
+  "question": "O que é galvanização?",
+  "options": [
+   "Defeito da tinta em que ela se apresenta na consistência de um gel, devido a uma desestabilização da resina",
+   "Defeito da tinta ocasionado pela separação dos pigmentos coloridos na superfície por incompatibilidade de matéria-prima",
+   "Nenhuma das respostas anteriores",
+   "Revestimento metálico obtido pela deposição de camada de zinco sobre uma superfície de aço-carbono, por meio de imersão a quente ou eletrodeposição"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 45,
+  "question": "O que é abrasão?",
+  "options": [
+   "Desgaste decorrente do atrito entre superfícies",
+   "Material granulométrico utilizado na preparação de superfícies, com a finalidade de limpeza e/ou de abrir perfil de rugosidade",
+   "N.R.A.",
+   "Propriedade que alguns materiais possuem de incorporar substâncias"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 46,
+  "question": "O que é Sa 3?",
+  "options": [
+   "Tratamento mecânico",
+   "Tratamento manual",
+   "Jateamento abrasivo ao metal branco",
+   "Limpeza com solventes"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 47,
+  "question": "Qual atividade abaixo não é de responsabilidade do pintor?",
+  "options": [
+   "Emitir o relatório de inspeção de pintura após a conclusão dos trabalhos",
+   "Cuidar para que, no final das atividades diárias, a área esteja limpa e arrumada",
+   "Homogeneização, mistura e diluição das tintas e aplicação das tintas",
+   "Efetuar o preparo da superfície para eliminação da corrosão e de outras impurezas"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 48,
+  "question": "O grau 8 de intemperismo de superfície pintada está com aproximadamente?",
+  "options": [
+   "Área com corrosão igual a 33% da superfície",
+   "Área com corrosão igual ou maior que 50% da superfície",
+   "Área com corrosão menor que 0,1% da superfície",
+   "Área com corrosão maior que 10% da superfície"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 49,
+  "question": "O que é diluente?",
+  "options": [
+   "Processo de mudança das propriedades de uma tinta para formação de uma película seca",
+   "Redução de brilho na tinta de acabamento",
+   "Película de tinta aplicada na espessura especificada",
+   "Líquido volátil usado para ajustar a viscosidade de uma tinta, com o objetivo de facilitar sua aplicação"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 50,
+  "question": "O que é aderência?",
+  "options": [
+   "Todas as respostas anteriores",
+   "É a característica da tinta em que a película, durante a aplicação, nivela-se uniformemente sobre a superfície",
+   "É a propriedade que alguns materiais possuem de incorporar substâncias",
+   "É a propriedade de união entre o revestimento e o substrato ou entre demãos de revestimento"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 51,
+  "question": "Os graus de preparação de superfícies de aço por meio de jateamento abrasivo, conforme padrões fotográficos da ISO 8501-1 e ISO 8504-2, são?",
+  "options": [
+   "A; B; C; D",
+   "Sa 1; Sa 2; Sa 2½; Sa 3",
+   "8; 6; 4; 2; 0",
+   "WJ-1; WJ-2; WJ-3; WJ-4"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 52,
+  "question": "Corrosão puntiforme significa?",
+  "options": [
+   "A corrosão apresentando profundidade geralmente maior que seu diâmetro",
+   "A corrosão se processa em toda a extensão da superfície",
+   "A corrosão apresenta fundo arredondado e profundidade geralmente menor que seu diâmetro",
+   "N.R.A."
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 53,
+  "question": "São competências do pintor industrial?",
+  "options": [
+   "Realizar medição de espessura de película úmida (EPU)",
+   "Realizar limpeza por ação físico-química da superfície",
+   "Aplicar as tintas por meio de rolo e trincha",
+   "Todas as respostas anteriores"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 54,
+  "question": "Quais são exemplos de aditivos de uma tinta?",
+  "options": [
+   "Solvente, pigmento e aditivo",
+   "N.R.A.",
+   "Secante, plastificante e antimofo",
+   "Anilina, pigmento e resina"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 55,
+  "question": "Ao executarmos a tarefa de pintura, devemos usar proteção respiratória contra:",
+  "options": [
+   "Fungos ou bactérias",
+   "Pó",
+   "Só usamos se quisermos, pois não é obrigatório",
+   "Vapores orgânicos"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 56,
+  "question": "Quem é o examinador?",
+  "options": [
+   "Pessoa competente para conduzir e pontuar um exame, quando o exame requer julgamento profissional",
+   "Nenhuma das respostas anteriores",
+   "Pessoa que instrui o candidato durante o treinamento",
+   "Pessoa que fornece as informações de cadastramento do candidato"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 57,
+  "question": "Como é feito o processo de formação da película de uma tinta por meio de oxidação?",
+  "options": [
+   "Neste mecanismo, a secagem, cura e formação da película ocorrem pela evaporação dos solventes simultaneamente com o processo de oxidação com oxigênio do ar",
+   "A formação da película ocorre pela simples evaporação dos solventes presentes na tinta líquida",
+   "Neste mecanismo a polimerização só se dá à temperatura elevada e são aplicadas diretamente sobre o substrato metálico",
+   "Neste mecanismo a secagem, cura e formação da película ocorrem através de reações químicas de polimerização, as quais podem se processar na presença ou ausência de calor"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 58,
+  "question": "Qual resina apresenta melhor resistência aos raios UV?",
+  "options": [
+   "Epóxi-amida",
+   "Poliuretânica",
+   "Alquídica",
+   "Epóxi-amina"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 59,
+  "question": "Quando a superfície está contaminada com graxa e óleo, qual dos itens abaixo é mais indispensável para a etapa prévia da aplicação da tinta?",
+  "options": [
+   "Transferência",
+   "Desengorduramento",
+   "Abalroamento",
+   "Acondicionamento"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 60,
+  "question": "A superfície a ser pintada deve sempre estar:",
+  "options": [
+   "Isenta de corrosão, umidade e outros contaminantes",
+   "Todas as respostas anteriores",
+   "Isenta de óleo, graxa, gordura e sais",
+   "Isenta de carepa de laminação"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 61,
+  "question": "Após o hidrojateamento, havendo formação de oxidação superficial, em até qual grau de flash rust podemos realizar a pintura da superfície?",
+  "options": [
+   "Moderado",
+   "Severo",
+   "Leve",
+   "Agradável"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 62,
+  "question": "O que é falta de coesão?",
+  "options": [
+   "Força que mantém unidos entre si os constituintes de uma película, promovendo sua integridade e propriedades mecânicas",
+   "Tinta quando se desprende dentro dela mesma",
+   "Tinta quando se desprende de outra tinta",
+   "N.R.A."
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 63,
+  "question": "Qual é a finalidade do tratamento da superfície?",
+  "options": [
+   "Adicionar custo à obra",
+   "Cobrir imperfeições do material",
+   "Garantir uma boa aderência e desempenho do esquema de pintura",
+   "Proteger o substrato contra a corrosão e identificação de equipamentos e sinalização"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 64,
+  "question": "Qual o instrumento utilizado para verificação da temperatura da superfície?",
+  "options": [
+   "Termo-higrômetro",
+   "Rugosímetro",
+   "Termômetro de contato",
+   "Mikrotest"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 65,
+  "question": "A limpeza de superfície de aço com o uso de solvente tem como finalidade remover que tipo de contaminantes?",
+  "options": [
+   "Maresia",
+   "Sal",
+   "Particulados",
+   "Óleo"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 66,
+  "question": "Qual a finalidade da pintura industrial?",
+  "options": [
+   "Proteção contra corrosão",
+   "Todas as respostas",
+   "Estética",
+   "Auxiliar na segurança industrial"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 67,
+  "question": "Qual definição para grau de intemperismo grau B?",
+  "options": [
+   "Superfície de aço completamente coberta de carepa de laminação intacta e aderente, com pouca ou nenhuma corrosão",
+   "Superfície de aço da qual a carepa de laminação tenha sido removida pela corrosão atmosférica ou possa ser retirada por meio de raspagem, e que apresenta pequenos alvéolos",
+   "Superfície de aço da qual a carepa de laminação tenha sido removida pela corrosão atmosférica e que apresenta corrosão alveolar de severa intensidade",
+   "Superfície de aço com princípio de corrosão atmosférica da qual a carepa de laminação tenha começado a desagregar"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 68,
+  "question": "Um esquema de pintura normal é constituído de quantas demãos de tintas e quais são?",
+  "options": [
+   "São 03 — fundo, intermediária e acabamento",
+   "São 04 — solvente, pigmento, aditivo e resina",
+   "N.R.A.",
+   "São 02 — intermediária e acabamento"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 69,
+  "question": "O que é adsorção?",
+  "options": [
+   "Processo pelo qual uma camada ultrafina de uma substância se forma sobre a superfície de outra substância",
+   "Substância integrante da composição que confere à tinta, ou à película formada, melhorias nas propriedades específicas e/ou desejadas",
+   "N.R.A.",
+   "Agente de cura combinado com uma porção da resina epóxi"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 70,
+  "question": "O que é shelf-life?",
+  "options": [
+   "Tempo de espera para aplicar a tinta",
+   "Tempo de validade",
+   "Tempo para efetuar a repintura",
+   "Tempo da vida útil da mistura"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 71,
+  "question": "Para a aplicação de tinta por meio de trincha, podemos afirmar que:",
+  "options": [
+   "É utilizada em pintura de reforço de tintas ricas em zinco",
+   "É utilizada em áreas onde se necessita de grande produtividade",
+   "É utilizada em áreas de difíceis acessos, cantos vivos, quinas, cordões de solda etc.",
+   "Seu processo de aplicação é por meio de pulverização"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 72,
+  "question": "Qual a tinta que seca por meio de coalescência?",
+  "options": [
+   "Base de água (PVA)",
+   "Alquídica",
+   "Betuminosa",
+   "Epóxi"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 73,
+  "question": "O que é corrosão?",
+  "options": [
+   "É um processo natural de jateamento abrasivo",
+   "É a transformação de um material pela sua interação química ou eletroquímica com o meio em que se encontra",
+   "É uma carepa de laminação grau A",
+   "N.R.A."
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 74,
+  "question": "O que é demão?",
+  "options": [
+   "Película de tinta aplicada na espessura especificada",
+   "Redução de brilho na tinta de acabamento",
+   "Testemunho escrito para avaliação do conhecimento teórico da função ao candidato",
+   "Processo que utiliza jato de água para limpeza e preparo de superfície metálica, podendo ser de baixa, alta e ultra-alta pressões"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 75,
+  "question": "Quais são os padrões de flash rust?",
+  "options": [
+   "Sa 1, Sa 2, Sa 3 e Sa 2½",
+   "Bom, médio e ruim",
+   "Nenhuma das respostas anteriores",
+   "Leve, moderado e severo"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 76,
+  "question": "Qual a temperatura máxima para aplicação de tintas em superfície metálica?",
+  "options": [
+   "85 °C",
+   "52 °C",
+   "68 °C",
+   "60 °C"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 77,
+  "question": "O que é falta de adesão?",
+  "options": [
+   "Tinta quando se desprende do substrato ou nas demãos de tinta subsequentes",
+   "Tinta quando se parte no meio no filme seco",
+   "Tinta quando se desprende dentro dela mesma",
+   "Todas as respostas acima"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 78,
+  "question": "Como ocorre o processo de formação da película de uma tinta por meio de polimerização térmica?",
+  "options": [
+   "Este processo ocorre somente a temperaturas elevadas e são aplicadas diretamente sobre o substrato metálico",
+   "Este processo ocorre somente pela secagem, cura e formação da película, através de reações químicas de polimerização, as quais podem se processar na presença ou ausência de calor",
+   "Este processo ocorre somente pela secagem, cura e formação da película, pela evaporação dos solventes simultaneamente com o processo de oxidação com oxigênio do ar",
+   "Este processo ocorre somente pela formação da película, pela simples evaporação dos solventes presentes na tinta líquida"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 79,
+  "question": "Agente de cura é o mesmo que:",
+  "options": [
+   "N.R.A.",
+   "Agente anti-incrustante",
+   "Agente antioxidante",
+   "Agente endurecedor"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 80,
+  "question": "É permitida a utilização de fluxo de ar sob a superfície da tinta, com a finalidade de misturá-la ou homogeneizá-la?",
+  "options": [
+   "É permitida para tintas ricas em zinco",
+   "Não é permitida em nenhum caso",
+   "Não é permitida, salvo se a tinta secar por evaporação de solvente",
+   "É permitida para tintas que secam por meio de oxidação"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 81,
+  "question": "O que é impermeabilidade?",
+  "options": [
+   "Defeito superficial na película da tinta caracterizado pela presença de materiais impróprios (abrasivos, pelos, poeira e outros contaminantes)",
+   "Propriedade de uma película de impedir a passagem de gases, vapores e líquidos",
+   "Condições climáticas naturais ou artificiais",
+   "Pigmento que possui o formato de pequenas lâminas, como o alumínio e o óxido de ferro micáceo"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 82,
+  "question": "O que é escorrimento?",
+  "options": [
+   "É uma proteção anticorrosiva",
+   "São marcas em forma de sulcos deixadas por trincha ou pincel durante a aplicação",
+   "É a variação da espessura fora dos limites de tolerância especificados",
+   "É o defeito ocorrido durante a aplicação do revestimento em forma de ondas ou lágrimas"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 83,
+  "question": "Qual o padrão de limpeza que obtemos realizando tratamento manual em superfície de aço?",
+  "options": [
+   "Sa 2½",
+   "St 2",
+   "WJ-2",
+   "St 4"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 84,
+  "question": "O que é decapagem?",
+  "options": [
+   "Remoção de óxidos por processo químico ou eletroquímico",
+   "Película de tinta aplicada na espessura especificada",
+   "Nenhuma das respostas anteriores",
+   "Processo de mudança das propriedades de uma tinta para formação de uma película seca"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 85,
+  "question": "Resinas que secam em exposição por oxidação ao ar ou polimerização por calor?",
+  "options": [
+   "Resinas alquídicas",
+   "Resinas que secam por coalescência",
+   "N.R.A.",
+   "Resinas que secam por hidrólise"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 86,
+  "question": "O que é abrasivo?",
+  "options": [
+   "Agente de cura combinado com uma porção da resina epóxi",
+   "Propriedade que alguns materiais possuem de incorporar substâncias",
+   "Material granulométrico utilizado na preparação de superfícies, com a finalidade de limpeza e/ou de abrir perfil de rugosidade",
+   "Desgaste decorrente do atrito entre superfícies"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 87,
+  "question": "O que é pite?",
+  "options": [
+   "Falha que pode ocorrer em algumas tintas, deixando-as pegajosas após o término de seu tempo de secagem",
+   "Barreira física aderente, com espessura mensurável, resultante da aplicação de um protetivo contra corrosão sobre uma superfície metálica",
+   "Resultado de corrosão em forma de cavidade no substrato metálico, com fundo anguloso e, geralmente, com profundidade maior que seu diâmetro",
+   "Defeito caracterizado por depressão circular, em formato semelhante ao olho de peixe, decorrente de contaminação por óleo na tinta ou superfície"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 88,
+  "question": "Quais os dispositivos e equipamentos principais para tratamento da superfície?",
+  "options": [
+   "Agulheiros, lixadeiras, picadores, lixas e escovas manuais",
+   "Rolo, trincha, pistola convencional e pistola sem ar (airless)",
+   "Equipamento para aplicação de metalização por aspersão térmica",
+   "Alicate multamperímetro, martelo bola e furadeira"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 89,
+  "question": "O que é stripe coat?",
+  "options": [
+   "Pintura com rolo de 09 cm",
+   "Pintura com pistola airless",
+   "Pintura com pistola convencional",
+   "Pintura de reforço com trincha"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 90,
+  "question": "Quais as temperaturas mínimas e máximas do substrato para a pintura de tintas ricas em zinco?",
+  "options": [
+   "3 °C acima do ponto de orvalho e 40 °C",
+   "3 °C acima do ponto de orvalho e 52 °C",
+   "N.R.A.",
+   "5 °C e 52 °C"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 91,
+  "question": "As tintas zarcão, cromato de zinco e fosfato de zinco são utilizadas na proteção por?",
+  "options": [
+   "Proteção por alta temperatura",
+   "Proteção catódica",
+   "Barreira",
+   "Passivação anódica"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 92,
+  "question": "Podemos afirmar que agulheiros/desencrustadores e lixadeiras pneumáticas são:",
+  "options": [
+   "Ferramentas para jateamento abrasivo",
+   "Ferramentas mecânicas",
+   "Ferramentas manuais",
+   "Ferramentas manuais e mecânicas"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 93,
+  "question": "Tinta pigmentada com fosfato de zinco é largamente utilizada na proteção?",
+  "options": [
+   "Catódica",
+   "Barreira",
+   "Todas as respostas acima",
+   "Anódica"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 94,
+  "question": "Qual das tintas abaixo pode ser aplicada em superfícies úmidas e não tem restrição de umidade relativa do ar e ponto de orvalho?",
+  "options": [
+   "Tinta epóxi curada com poliamida e tolerante a superfície molhada",
+   "Poliuretano acrílico",
+   "Etil silicato de zinco",
+   "Isocianato"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 95,
+  "question": "Dentre as tintas abaixo, qual delas dá origem a produtos que apresentam excelente aderência sobre aço galvanizado?",
+  "options": [
+   "Epóxi",
+   "Monolítico",
+   "Poliuretano",
+   "Isocianato"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 96,
+  "question": "Ao manusearmos tintas e solventes devemos usar luvas de:",
+  "options": [
+   "Borracha ou nitrílica",
+   "É melhor sem luvas; caso suje as mãos, é só limpar com solvente",
+   "Raspa ou couro",
+   "Malha ou algodão"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 97,
+  "question": "Podemos afirmar que micrômetro é igual a:",
+  "options": [
+   "Milésima parte do centímetro",
+   "Milésima parte do milímetro",
+   "Centésimo de segundo",
+   "Milésima parte do metro"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 98,
+  "question": "O que vem descrito no rótulo da tinta?",
+  "options": [
+   "Seca para repintura",
+   "Norma, cor, proporção entre componentes, validade, fabricação",
+   "Petrobras, Gepem, Semim",
+   "Ainda úmida"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 99,
+  "question": "O que é uma corrosão alveolar?",
+  "options": [
+   "Apresenta fundo arredondado e profundidade geralmente menor que seu diâmetro",
+   "É uma corrosão que se apresenta em toda a extensão do substrato",
+   "São cavidades apresentando profundidade geralmente maior que seu diâmetro",
+   "Forma de trincas que se propagam pelo interior dos grãos"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 100,
+  "question": "Qual tinta com propriedades anticorrosivas é adequada para aplicação direta sobre o substrato e como base para as demãos subsequentes?",
+  "options": [
+   "Tinta pigmentada com alumínio",
+   "Tinta intermediária",
+   "Tinta de fundo ou primer",
+   "Tinta de acabamento"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 101,
+  "question": "O que é espessura irregular?",
+  "options": [
+   "Marcas em forma de sulcos deixadas por trincha ou pincel durante a aplicação",
+   "Defeito ocorrido durante a aplicação do revestimento em forma de ondas ou lágrimas",
+   "Variação da espessura fora dos limites de tolerância especificados",
+   "Defeito superficial na película, caracterizado pelo aparecimento de rugas"
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 102,
+  "question": "Qual a temperatura máxima da superfície para aplicação de tintas ricas em zinco?",
+  "options": [
+   "40 °C",
+   "85 °C",
+   "N.R.A.",
+   "52 °C"
+  ],
+  "answer": "A"
+ },
+ {
+  "position": 103,
+  "question": "Quais itens abaixo formam um revestimento orgânico?",
+  "options": [
+   "Galvanização e metalização",
+   "Fosfatização e cromatização",
+   "Tintas e polímeros",
+   "N.R.A."
+  ],
+  "answer": "C"
+ },
+ {
+  "position": 104,
+  "question": "Qual a finalidade do tratamento de superfície por meio de hidrojateamento a ultra alta pressão?",
+  "options": [
+   "Nenhuma das respostas anteriores",
+   "Remover toda carepa solta, pintura antiga solta ou firmemente aderida, corrosão existente, óleos e graxas da superfície",
+   "Retirar rebarba da superfície",
+   "Remover corrosão a 2 metros de distância do bico"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 105,
+  "question": "O que é descolamento?",
+  "options": [
+   "Alteração da cor original",
+   "Interrupção na estrutura física da película seca, expondo ou não o substrato",
+   "Redução de brilho na tinta de acabamento",
+   "Defeito causado pela perda de aderência da película seca"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 106,
+  "question": "Qual o instrumento utilizado para medição da umidade relativa do ar?",
+  "options": [
+   "Hi-Lo",
+   "Termo-higrômetro",
+   "Paquímetro",
+   "Mikrotest"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 107,
+  "question": "Onde devemos armazenar as tintas e solventes?",
+  "options": [
+   "No almoxarifado junto com todos os equipamentos de pintura",
+   "No galpão de pintura, para ficar mais perto do local de trabalho",
+   "Em local bem fechado com paredes de alvenaria para que ninguém as veja, evitando roubo",
+   "Em local ventilado, seco, coberto e livre de faíscas elétricas e calor forte"
+  ],
+  "answer": "D"
+ },
+ {
+  "position": 108,
+  "question": "Qual a finalidade do pigmento em uma tinta?",
+  "options": [
+   "N.R.A.",
+   "Conferir cobertura, cor, opacidade ou ação anticorrosiva às tintas",
+   "Fazer a função aglomerante da tinta",
+   "Secar a tinta após aplicada"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 109,
+  "question": "Em que caso é permitido a adição de secante em tintas?",
+  "options": [
+   "Quando a tinta for aplicada a uma temperatura ambiente baixa",
+   "Em nenhum caso",
+   "Em caso da tinta estar secando lentamente",
+   "Quando o processo de cura da tinta for lento e o fabricante, após consultado, liberar o uso"
+  ],
+  "answer": "B"
+ },
+ {
+  "position": 110,
+  "question": "Ao executarmos a tarefa de tratamento com lixadeira, devemos usar proteção respiratória contra:",
+  "options": [
+   "Só usamos se quisermos, pois não é obrigatório",
+   "Fungos ou bactérias",
+   "Vapores orgânicos",
+   "Pó"
+  ],
+  "answer": "D"
+ }
+]
